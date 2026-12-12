@@ -30,7 +30,7 @@ Independent developer & creator. Curious about unusual devices, interfaces, and 
 
 [![Light bulb with four lighting controls](assets/yeelight-art.svg)](https://github.com/mor4ee/yeelight-for-flexbar)
 
-Control your lights over the local network, without a cloud account.
+Control your lights over the local network,<br>without a cloud account.
 
 Switch lights on or off. Adjust brightness, color temperature, hue and saturation from your FlexBar.
 
@@ -41,7 +41,7 @@ Switch lights on or off. Adjust brightness, color temperature, hue and saturatio
 </td></tr>
 </table>
 <table align="left">
-<tr><td width="336" height="391" valign="top">
+<tr><td width="328" height="381" valign="top">
 
 ### <img src="assets/battery-title.svg" width="100%" height="44" alt="Battery">
 
@@ -54,11 +54,11 @@ Check the charge of a compatible mouse, keyboard or controller on your FlexBar.
 <img src="assets/battery-meta.svg" width="100%" height="40" alt="C# · Tap to refresh">
 
 </td></tr>
-<tr><td height="211" valign="top">
+<tr><td valign="top">
 
 > ### <img src="assets/guides-title.svg" width="100%" height="44" alt="Plugin guides">
 >
-> [Set up Yeelight on your LAN](https://github.com/mor4ee/yeelight-for-flexbar/blob/main/docs/SETUP.md)<br><br>[Check supported devices](https://github.com/mor4ee/BatteryFlexBar/blob/public/docs/COMPATIBILITY.md)
+> [Set up Yeelight on your LAN](https://github.com/mor4ee/yeelight-for-flexbar/blob/main/docs/SETUP.md)<br>[Check supported devices](https://github.com/mor4ee/BatteryFlexBar/blob/public/docs/COMPATIBILITY.md)
 >
 > <img src="assets/guides-meta.svg" width="100%" height="40" alt="README · EN · RU · ES · ZH">
 
